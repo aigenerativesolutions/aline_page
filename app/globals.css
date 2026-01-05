@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Lato:wght@300;400;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-azul-profundo: #2F4858;
+  --color-dourado-areia: #D1B68A;
+  --color-rosa-cha: #E8CFC7;
+  --color-cinza-avela: #BFB6AD;
+  --color-branco-neve: #FFFFFF;
+
+  --font-family-playfair: 'Playfair Display', serif;
+  --font-family-lato: 'Lato', sans-serif;
+  --font-family-cormorant: 'Cormorant Garamond', serif;
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-family-lato);
+  color: var(--color-azul-profundo);
+  background-color: var(--color-branco-neve);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-family-playfair);
+}
+
+.text-gradient {
+  background: linear-gradient(to right, var(--color-dourado-areia), var(--color-azul-profundo));
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.section-padding {
+  padding: 5rem 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .section-padding {
+    padding: 5rem 3rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .section-padding {
+    padding: 5rem 6rem;
+  }
+}
+
+.container-custom {
+  max-width: 80rem;
+  margin-left: auto;
+  margin-right: auto;
+}

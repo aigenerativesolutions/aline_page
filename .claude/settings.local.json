@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(copy \"WhatsApp Image 2025-12-10 at 7.54.30 AM.jpeg\" \"public/images/logo-primary.jpeg\")",
+      "Bash(copy \"25803_2d9b31821d139ba49169523dd93d0602-11_09_2025, 16_21_00.png\" \"public/images/logo-full.png\")",
+      "Bash(copy \"WhatsApp Image 2025-12-10 at 8.01.26 AM.jpeg\" \"public/images/aline-casual.jpeg\")",
+      "Bash(copy \"WhatsApp Image 2025-12-10 at 8.01.54 AM.jpeg\" \"public/images/aline-speaking.jpeg\")",
+      "Bash(npm run build:*)",
+      "Bash(npm run dev:*)"
+    ]
+  }
+}
